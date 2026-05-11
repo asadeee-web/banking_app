@@ -27,7 +27,7 @@ This project follows the **MVVM (Model-View-ViewModel)** architectural pattern:
 
 ### Prerequisites
 
-- Flutter SDK (3.35.4 or higher)
+- Flutter SDK (3.0.0 or higher)
 - Android Studio / VS Code
 - `google_fonts` package (handled via `pubspec.yaml`)
 
